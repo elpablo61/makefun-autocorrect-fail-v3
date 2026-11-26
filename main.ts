@@ -2,6 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One line, a real autocorrect slip in an office email: the analysis became something else entirely. 76 chars. Gate: 1-199 chars, single line, no trailing newline.
+// The slip itself: "analysis" autocorrected to "anal sex" — the email still reads as a normal work request, which is why it lands.
 const AUTOCORRECT_FAIL =
   "The anal sex is due Friday, please send it to my inbox by noon, thanks, Dave";
 
